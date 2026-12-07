@@ -19,6 +19,22 @@
   ],
   "notifications": [
     {
+      "id": "2026-12-03-west-bengal-holiday-list-for-2027-published",
+      "date": "2026-12-03",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "West Bengal",
+      "title": "Holiday list for 2027 published",
+      "summary": "West Bengal has notified its 2027 holidays in three lists: public holidays under the Negotiable Instruments Act (List I), additional days when State Government offices close (List II) and sectional holidays for particular communities (List III). Durga Puja office closures run through the first half of October. Employers in West Bengal should use List I when fixing NI Act and festival holidays for 2027.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Finance Department (Audit Branch), Government of West Bengal",
+      "notification_no": "No. 4418-F(P2)",
+      "url": "https://finance.wb.gov.in/writereaddata/4418-F(P2).pdf",
+      "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-12-01-maharashtra-social-security-maharashtra-rules-2026-notified",
       "date": "2026-12-01",
       "category": "Labour Codes",
@@ -48,6 +64,54 @@
       "notification_no": "Maharashtra Government Gazette Extraordinary No. 102, 1 December 2026",
       "url": "https://www.sgcms.com/regulatory-updates/wp-content/uploads/2026/12/1796255788800-maharashtra-industrial-relation-rules-2026-Notified_.pdf",
       "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-11-26-himachal-pradesh-holiday-list-for-2027-published",
+      "date": "2026-11-26",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Himachal Pradesh",
+      "title": "Holiday list for 2027 published",
+      "summary": "Himachal Pradesh has declared its gazetted holidays for 2027, with separate gazetted holidays for women employees and a list of restricted holidays from which employees may take two. Deputy Commissioners may add two local holidays in their districts. The holidays in Annexure-IV are also holidays under the Negotiable Instruments Act.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration Department, Government of Himachal Pradesh",
+      "notification_no": "No. GAD-A(F)10-8/2025",
+      "url": "https://himachal.nic.in/gad/Content/AllNotifications",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-11-25-jharkhand-holiday-list-for-2027-published",
+      "date": "2026-11-25",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Jharkhand",
+      "title": "Holiday list for 2027 published",
+      "summary": "Jharkhand has declared its 2027 holidays under Section 25 of the Negotiable Instruments Act, along with additional days on which State Government offices close by executive order. The annual closing of bank accounts on 1 April 2027 applies to banks only, not to government offices. Employers in Jharkhand should plan their 2027 holiday calendars from the Schedule I list.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Personnel, Administrative Reforms & Rajbhasha Department, Government of Jharkhand",
+      "notification_no": "No. 10/सा०अव०-03-04/2026 का.-7024",
+      "url": "https://egazette.jharkhand.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-11-21-karnataka-holiday-list-for-2027-published",
+      "date": "2026-11-21",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Karnataka",
+      "title": "Holiday list for 2027 published",
+      "summary": "Karnataka has sanctioned 18 general holidays for 2027, in addition to all second and fourth Saturdays and Sundays. Several festivals, including Independence Day and Christmas, fall on Sundays or weekend Saturdays and are not listed separately. Government offices across the State close on these days.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Department of Personnel and Administrative Reforms, Government of Karnataka",
+      "notification_no": "No. DPAR 12 HHL 2026",
+      "url": "https://dpar.karnataka.gov.in/",
+      "url_type": "page",
       "copy_type": "official"
     },
     {
@@ -243,6 +307,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-10-30-odisha-holiday-list-for-2027-published",
+      "date": "2026-10-30",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Odisha",
+      "title": "Holiday list for 2027 published",
+      "summary": "Odisha's Revenue and Disaster Management Department has notified the holidays to be observed in 2027 by State Government offices, set out in annexed schedules. Employers in Odisha should check the schedules when planning their 2027 holiday calendar.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Revenue & Disaster Management Department, Government of Odisha",
+      "notification_no": "No. RDM-Reg-MISC-0014-2026-44027/R",
+      "url": "https://odisha.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-10-28-central-esic-new-amnesty-scheme-extended-to-31-december",
       "date": "2026-10-28",
       "category": "ESIC",
@@ -403,6 +483,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-10-06-arunachal-pradesh-holiday-list-for-2027-published",
+      "date": "2026-10-06",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Arunachal Pradesh",
+      "title": "Holiday list for 2027 published",
+      "summary": "Arunachal Pradesh has declared gazetted holidays for 2027 for all State Government offices and institutions, with up to two local holidays per district and two restricted holidays per employee. These holidays do not apply to banks and financial institutions, for which a separate notification will be issued.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration Department, Government of Arunachal Pradesh",
+      "notification_no": "No. GA-10/2015",
+      "url": "https://arunachalipr.gov.in/post/notification-for-2027-holiday-list",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-10-06-gujarat-minimum-wages-for-october-2026-to-march-2027",
       "date": "2026-10-06",
       "category": "Minimum Wages",
@@ -479,6 +575,22 @@
       "authority": "Labour Department, Government of Andhra Pradesh",
       "notification_no": "No. G/3186486/2026",
       "url": "https://labour.ap.gov.in",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-09-24-punjab-shops-and-establishments-may-open-24x7",
+      "date": "2026-09-24",
+      "category": "Shops & Establishments",
+      "jurisdiction": "State",
+      "state": "Punjab",
+      "title": "Shops and establishments may stay open 24x7",
+      "summary": "Punjab has exempted all registered shops and establishments from the opening-hours and closed-day provisions (Sections 9 and 10(1)) of the Punjab Shops and Commercial Establishments Act, 1958, so they may stay open round the clock on all days. The exemption has no end date, but establishments must comply with the POSH Act, the Labour Department's conditions for women on night shifts, child labour law and all four Labour Codes, or it can be withdrawn.",
+      "effective": "24 September 2026, until further orders",
+      "effective_date": "2026-09-24",
+      "authority": "Department of Labour, Government of Punjab",
+      "notification_no": "No. LabOPSCA/2/2024-5L/453",
+      "url": "https://pblabour.gov.in/",
       "url_type": "page",
       "copy_type": "official"
     },
@@ -723,6 +835,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-07-28-ladakh-code-on-wages-ladakh-rules-2026-notified",
+      "date": "2026-07-28",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Ladakh",
+      "title": "Code on Wages (Ladakh) Rules, 2026 notified",
+      "summary": "Ladakh has issued final rules under the Code on Wages, 2019, replacing the Jammu and Kashmir Payment of Wages and Minimum Wages rules that applied in the UT. Employers in Ladakh should move wage payment, minimum wage and register procedures to the new rules.",
+      "effective": "On final publication (Gazette dated 3 August 2026)",
+      "effective_date": "2026-08-03",
+      "authority": "Administration of the Union Territory of Ladakh",
+      "notification_no": "S.O. 231",
+      "url": "https://www.sgcms.com/regulatory-updates/final-labour-code-rules-ladakh/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-07-22-west-bengal-draft-west-bengal-osh-rules-2026-published",
       "date": "2026-07-22",
       "category": "Labour Codes",
@@ -752,6 +880,22 @@
       "url": "https://betastate.bihar.gov.in/file_2/FileUpload/2026/Aug/11-Aug-2026/35/DyPage/0c0a61aa-c040-44f4-bf5c-72dcaa62ae8e.pdf",
       "url_type": "pdf",
       "id": "2026-07-22-bihar-bihar-gazette-notifications-under-the-code-on-wa",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-07-20-ladakh-code-on-social-security-ladakh-rules-2026",
+      "date": "2026-07-20",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Ladakh",
+      "title": "Code on Social Security (Ladakh) Rules, 2026 notified",
+      "summary": "Ladakh has issued final rules under the Code on Social Security, 2020, replacing the Jammu and Kashmir workmen's compensation and related rules that applied in the UT. Employers in Ladakh should follow the new rules for social security matters under the Code.",
+      "effective": "After final publication (Gazette dated 3 August 2026)",
+      "effective_date": "2026-08-03",
+      "authority": "Administration of the Union Territory of Ladakh",
+      "notification_no": "S.O. 224",
+      "url": "https://www.sgcms.com/regulatory-updates/final-labour-code-rules-ladakh/",
+      "url_type": "page",
       "copy_type": "official"
     },
     {
@@ -831,6 +975,22 @@
       "authority": "Labour Department, Government of West Bengal",
       "notification_no": "No. 30/Stat/14/RW/24/2023/LCS/JLC",
       "url": "https://labour.wb.gov.in",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-06-15-lakshadweep-code-on-wages-lakshadweep-rules-notified",
+      "date": "2026-06-15",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Lakshadweep",
+      "title": "Code on Wages (Lakshadweep) Rules notified",
+      "summary": "The Lakshadweep Administration has published its final rules under the Code on Wages, 2019, replacing earlier wage rules in the UT. Employers in Lakshadweep should follow them for minimum wages, wage payment, deductions and registers.",
+      "effective": "After final publication (15 June 2026)",
+      "effective_date": "2026-06-15",
+      "authority": "Lakshadweep Administration (Labour, Employment & Training)",
+      "notification_no": "F. No. 08/01/2024-LE&T",
+      "url": "https://www.sgcms.com/regulatory-updates/final-labour-code-rules-lakshadweep/",
       "url_type": "page",
       "copy_type": "official"
     },
@@ -995,6 +1155,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-03-25-lakshadweep-code-on-social-security-lakshadweep-rules",
+      "date": "2026-03-25",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Lakshadweep",
+      "title": "Code on Social Security (Lakshadweep) Rules notified",
+      "summary": "The Lakshadweep Administration has published its final rules under the Code on Social Security, 2020, replacing all earlier rules on the subject in the UT. Employers in Lakshadweep should follow them for social security matters under the Code.",
+      "effective": "After final publication (30 March 2026)",
+      "effective_date": "2026-03-30",
+      "authority": "Lakshadweep Administration (Labour, Employment & Training)",
+      "notification_no": "F.No. 08/03/2024-LE&T/72",
+      "url": "https://www.sgcms.com/regulatory-updates/final-labour-code-rules-lakshadweep/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-02-28-maharashtra-profession-tax-due-dates-brought-forward-to-the",
       "date": "2026-02-28",
       "category": "Professional Tax",
@@ -1121,6 +1297,22 @@
       "url": "https://wburbanservices.gov.in",
       "url_type": "page",
       "copy_type": "rcpl"
+    },
+    {
+      "id": "2021-12-17-arunachal-pradesh-code-on-social-security-rules",
+      "date": "2021-12-17",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Arunachal Pradesh",
+      "title": "Code on Social Security (Arunachal Pradesh) Rules in force",
+      "summary": "Arunachal Pradesh finalised its rules under the Code on Social Security, 2020 in December 2021, and they apply from the date the Code itself took effect. Employers in the State should follow them for social security matters under the Code.",
+      "effective": "From the date the Code on Social Security came into effect",
+      "effective_date": "",
+      "authority": "Department of Labour and Employment, Government of Arunachal Pradesh",
+      "notification_no": "No. LAB(W)17/2021 (Gazette Extraordinary No. 285, 23 Dec 2021)",
+      "url": "https://www.sgcms.com/regulatory-updates/final-labour-code-rules-arunachal-pradesh/",
+      "url_type": "page",
+      "copy_type": "official"
     }
   ],
   "archive": [
