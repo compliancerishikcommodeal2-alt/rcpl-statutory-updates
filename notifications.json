@@ -355,6 +355,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-10-23-odisha-professional-tax-repeal-act-2026-published",
+      "date": "2026-10-23",
+      "category": "Professional Tax",
+      "jurisdiction": "State",
+      "state": "Odisha",
+      "title": "Professional Tax Repeal Act, 2026 published",
+      "summary": "The Odisha Legislative Assembly has passed an Act repealing the State's professional tax law of 2000, with effect from 1 April 2026; it also replaces the April 2026 repeal Ordinance. Employers in Odisha should not deduct or deposit professional tax for any period from April 2026, but tax and returns due for earlier periods are still payable.",
+      "effective": "1 April 2026",
+      "effective_date": "2026-04-01",
+      "authority": "Law Department, Government of Odisha",
+      "notification_no": "No. 14298-Legis-39/2026/L (Odisha Gazette Extraordinary No. 4793)",
+      "url": "https://finance.odisha.gov.in/en/notification/tax-profession",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-10-21-uttar-pradesh-minimum-wages-revised-from-1-october-2026",
       "date": "2026-10-21",
       "category": "Minimum Wages",
@@ -940,11 +956,11 @@
       "effective": "Until 28 December 2026",
       "effective_date": "2026-06-29",
       "authority": "Employees’ Provident Fund Organisation",
-      "notification_no": "Amnesty, 2026 under the EPF Scheme, 2026; EPFO circular dated 11 July 2026",
+      "notification_no": "AMNESTY, 2026 – Part C of the Annexure to the EPF Scheme, 2026 (G.S.R. 525(E), 29.06.2026)",
       "url": "https://www.epfindia.gov.in/site_en/circulars.php",
       "url_type": "page",
       "id": "2026-06-29-central-pf-trust-amnesty-open-until-28-december-2026",
-      "copy_type": "rcpl"
+      "copy_type": "official"
     },
     {
       "id": "2026-06-23-delhi-mcd-merges-trade-licence-with-property-tax",
@@ -1120,22 +1136,6 @@
       "url": "https://pblabour.gov.in/",
       "url_type": "page",
       "id": "2026-05-01-punjab-minimum-wages-revised-under-the-code-on-wages",
-      "copy_type": "official"
-    },
-    {
-      "id": "2026-04-21-odisha-professional-tax-abolished",
-      "date": "2026-04-21",
-      "category": "Professional Tax",
-      "jurisdiction": "State",
-      "state": "Odisha",
-      "title": "Professional Tax abolished",
-      "summary": "An ordinance repealed Odisha’s Professional Tax with retrospective effect. No PT is payable from 1 April 2026; arrears for earlier periods can still be recovered.",
-      "effective": "1 April 2026",
-      "effective_date": "2026-04-01",
-      "authority": "Commissionerate of CT & GST, Government of Odisha",
-      "notification_no": "Odisha Ordinance 02 of 2026 (Gazette No. 1496)",
-      "url": "https://odishatax.gov.in",
-      "url_type": "page",
       "copy_type": "official"
     },
     {
@@ -1351,6 +1351,24 @@
       "copy_type": "official",
       "archived_on": "2026-11-23",
       "archived_reason": "Expired – the campaign closed on 31 Oct 2026"
+    },
+    {
+      "id": "2026-04-21-odisha-professional-tax-abolished",
+      "date": "2026-04-21",
+      "category": "Professional Tax",
+      "jurisdiction": "State",
+      "state": "Odisha",
+      "title": "Professional Tax abolished",
+      "summary": "An ordinance repealed Odisha’s Professional Tax with retrospective effect. No PT is payable from 1 April 2026; arrears for earlier periods can still be recovered.",
+      "effective": "1 April 2026",
+      "effective_date": "2026-04-01",
+      "authority": "Commissionerate of CT & GST, Government of Odisha",
+      "notification_no": "Odisha Ordinance 02 of 2026 (Gazette No. 1496)",
+      "url": "https://odishatax.gov.in",
+      "url_type": "page",
+      "copy_type": "official",
+      "archived_on": "2026-12-07",
+      "archived_reason": "Replaced by Odisha Professional Tax Repeal Act, 2026 (23 Oct 2026)"
     }
   ]
 }
