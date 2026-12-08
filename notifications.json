@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -240,6 +240,22 @@
       "notification_no": "26/53/2026/LAB-535",
       "url": "https://www.sgcms.com/regulatory-updates/wp-content/uploads/2026/12/1796257354433-Notification_of_the_Goa_Shops_and_Establishments__Regulation_of_Employment_and_Conditions_of_Service.pdf",
       "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-11-14-telangana-gig-workers-rules-2026-notified",
+      "date": "2026-11-14",
+      "category": "Other",
+      "jurisdiction": "State",
+      "state": "Telangana",
+      "title": "Telangana Platform Based Gig Workers Rules, 2026 notified",
+      "summary": "Telangana has issued final rules under its Platform Based Gig Workers (Registration, Social Security and Welfare) Act, 2026. Aggregators and platforms must upload a database of all gig workers they engage to the Welfare Board's portal within 45 days of the Act's commencement and update it every quarter, name a Point of Contact of manager rank, and file an annual safety report (Form SAF-1) by 31 July. A Welfare Fund Fee of up to 2% of each payout, at a rate the State will notify separately, is to be self-declared and paid monthly within five working days of month-end; it must be borne by the platform and cannot be deducted from workers' pay.",
+      "effective": "From final publication in the Telangana Gazette",
+      "effective_date": "",
+      "authority": "Skills, Human Capital and Knowledge Training Initiatives (Lab-I) Department, Government of Telangana",
+      "notification_no": "G.O.Ms.No.18",
+      "url": "https://labour.telangana.gov.in/",
+      "url_type": "page",
       "copy_type": "official"
     },
     {
@@ -544,6 +560,22 @@
       "notification_no": "No. Shra.Aa.K/T.3/2026/503 to 524 dated 05.10.2026",
       "url": "https://col.gujarat.gov.in",
       "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-10-06-tamil-nadu-holiday-list-for-2027-published",
+      "date": "2026-10-06",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Tamil Nadu",
+      "title": "Holiday list for 2027 published",
+      "summary": "The Government of Tamil Nadu has declared 24 public holidays for 2027 under the Negotiable Instruments Act, 1881. They include Pongal (15 January), Thiruvalluvar Day (16 January), Republic Day, Tamil New Year's Day (14 April), May Day, Independence Day, Gandhi Jayanti, Ayutha Pooja (8 October), Deepavali (28 October) and Christmas; 1 April is a holiday only for commercial and co-operative banks. Employers in Tamil Nadu should use this list when fixing their 2027 national and festival holidays.",
+      "effective": "1 January 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Public (Miscellaneous) Department, Government of Tamil Nadu",
+      "notification_no": "G.O.(Ms.) No. 613",
+      "url": "https://cms.tn.gov.in/cms_migrated/document/GO/public_e_613_2026.pdf",
+      "url_type": "pdf",
       "copy_type": "official"
     },
     {
