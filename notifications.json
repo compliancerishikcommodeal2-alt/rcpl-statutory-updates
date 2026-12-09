@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -35,6 +35,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-12-02-central-draft-clc-central-fci-inspection-scheme-2026",
+      "date": "2026-12-02",
+      "category": "Labour Codes",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "Draft CLC (Central) Facilitation, Compliance and Inspection Scheme, 2026 published",
+      "summary": "The Labour Ministry has published a draft inspection scheme for establishments where the Central Government is the appropriate Government. Inspections would be picked by the Shram Suvidha Portal from a risk score built on employers' electronic returns, with quarterly team inspections for sites with 20 or more principal employer–contractor relations, monthly individual inspections, digital improvement notices and a one-year cooling-off period after an inspection. Comments can be sent to the Ministry within 45 days of publication.",
+      "effective": "Draft stage – comments within 45 days of 2 December 2026",
+      "effective_date": "",
+      "authority": "Ministry of Labour and Employment, Government of India",
+      "notification_no": "G.S.R. 1026(E) dated 2 December 2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278398.pdf",
+      "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-12-01-maharashtra-social-security-maharashtra-rules-2026-notified",
       "date": "2026-12-01",
       "category": "Labour Codes",
@@ -64,6 +80,38 @@
       "notification_no": "Maharashtra Government Gazette Extraordinary No. 102, 1 December 2026",
       "url": "https://www.sgcms.com/regulatory-updates/wp-content/uploads/2026/12/1796255788800-maharashtra-industrial-relation-rules-2026-Notified_.pdf",
       "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-11-30-andhra-pradesh-holiday-list-for-2027-published",
+      "date": "2026-11-30",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Andhra Pradesh",
+      "title": "Holiday list for 2027 published",
+      "summary": "Andhra Pradesh has notified 23 general holidays for 2027, besides all Sundays and second Saturdays, and allows government employees up to five optional holidays. The order states that these general holidays do not automatically apply to industrial establishments, so employers should follow their own festival-holiday notice under the applicable law.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration (Political.B) Department, Government of Andhra Pradesh",
+      "notification_no": "G.O.Rt.No. 2231 dated 30-11-2026",
+      "url": "https://goir.ap.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-11-28-telangana-holiday-list-for-2027-published",
+      "date": "2026-11-28",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Telangana",
+      "title": "Holiday list for 2027 published",
+      "summary": "Telangana has notified 27 general holidays for 2027, including Bonalu and Saddula Bathukamma, with all Sundays and second Saturdays closed and up to five optional holidays for government staff. As in earlier years, the general holidays do not by themselves apply to industrial establishments, which should fix their festival holidays separately.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration (Spl.E) Department, Government of Telangana",
+      "notification_no": "G.O.Rt.No. 1743 dated 28-11-2026",
+      "url": "https://gad.telangana.gov.in/",
+      "url_type": "page",
       "copy_type": "official"
     },
     {
@@ -227,6 +275,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-11-17-uttar-pradesh-holiday-list-for-2027-published",
+      "date": "2026-11-17",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Uttar Pradesh",
+      "title": "Holiday list for 2027 published",
+      "summary": "Uttar Pradesh has declared 26 public holidays for 2027 under the Negotiable Instruments Act, plus Maharishi Valmiki Jayanti (15 October 2027) as a public holiday outside that Act, along with a separate list of restricted holidays. Holidays tied to moon sighting may shift to the date actually observed. Employers in the State can use the list when fixing their 2027 holiday calendar.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration Section, Government of Uttar Pradesh",
+      "notification_no": "No. 5/III-2026-39(2)/2016 dated 17 November 2026",
+      "url": "https://up.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-11-16-goa-goa-shops-and-establishments-rules-2026-notified",
       "date": "2026-11-16",
       "category": "Shops & Establishments",
@@ -287,6 +351,22 @@
       "authority": "Labour Department, Government of Maharashtra",
       "notification_no": "No. COW-0126/C.R.09/Lab-7 dated 5 November 2026",
       "url": "https://mahakamgar.maharashtra.gov.in",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-11-04-gujarat-holiday-list-for-2027-published",
+      "date": "2026-11-04",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Gujarat",
+      "title": "Holiday list for 2027 published",
+      "summary": "Gujarat has declared 18 public holidays for 2027 for State Government offices, and lists nine further festivals, including Independence Day and Christmas, that fall on second or fourth Saturdays or Sundays. The holidays also apply to State undertakings, boards, corporations and panchayat offices. Private employers can use the list to plan their 2027 holidays.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration Department, Government of Gujarat",
+      "notification_no": "No. GS/34/2026/GAD/PBH/e-file/1/2026/4611 dated 04-11-2026",
+      "url": "https://gad.gujarat.gov.in/",
       "url_type": "page",
       "copy_type": "official"
     },
