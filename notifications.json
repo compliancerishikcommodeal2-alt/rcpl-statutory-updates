@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -579,6 +579,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-10-15-punjab-holiday-list-for-2027-published",
+      "date": "2026-10-15",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Punjab",
+      "title": "Holiday list for 2027 published",
+      "summary": "Punjab has notified its gazetted holidays for 2027, starting with the Prakash Purab of Sri Guru Gobind Singh Ji on 15 January, together with all Saturdays and Sundays. The list also covers Republic Day, Holi, Shaheedi Diwas of Bhagat Singh, Rajguru and Sukhdev, Baisakhi and May Day. Employers in Punjab can use it when fixing festival holidays for 2027.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Department of Personnel (Personnel Policy-3 Branch), Government of Punjab",
+      "notification_no": "No. 06/03/2026-2PP3/551, dated 15.10.2026",
+      "url": "https://punjab.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-10-14-uttarakhand-vda-revised-for-57-scheduled-employments",
       "date": "2026-10-14",
       "category": "Minimum Wages",
@@ -592,6 +608,22 @@
       "notification_no": "",
       "url": "https://cdnbbsr.s3waas.gov.in/s36547884cea64550284728eb26b0947ef/uploads/2026/10/20261017211345996.pdf",
       "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-10-13-sikkim-holiday-list-for-2027-published",
+      "date": "2026-10-13",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Sikkim",
+      "title": "Holiday list for 2027 published",
+      "summary": "Sikkim has declared its public holidays for 2027 for all Government offices, public sector undertakings and educational institutions, from New Year's Day and Maghe Sankranti in January through Losar, Saga Dawa, State Day on 16 May and Independence Day. Employers in Sikkim can use the schedule when fixing festival holidays for 2027.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Home Department, Government of Sikkim",
+      "notification_no": "No. 107/Home/2026, dated 13.10.2026",
+      "url": "https://sikkim.gov.in/",
+      "url_type": "page",
       "copy_type": "official"
     },
     {
@@ -624,6 +656,22 @@
       "notification_no": "No. LE&SD.9/2023/Pt/33",
       "url": "https://megpns.gov.in/gazette/",
       "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-10-07-central-esic-funeral-expenses-raised-to-20000",
+      "date": "2026-10-07",
+      "category": "ESIC",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "ESIC funeral expenses raised to ₹20,000",
+      "summary": "ESIC has fixed the funeral expenses payable on the death of an insured person at ₹20,000, up from ₹15,000, under Rule 21 of the Social Security (Central) Rules, 2026 read with Section 32(1)(f) of the Code on Social Security. The higher amount applies from 8 May 2026, so dependants (or the person who paid for the funeral) of insured employees who died on or after that date can claim it at the ESIC branch office. HR teams should update their employee benefit notes accordingly.",
+      "effective": "8 May 2026",
+      "effective_date": "2026-05-08",
+      "authority": "Employees' State Insurance Corporation",
+      "notification_no": "No. N-12011/1/2023-P&D dated 7 October 2026 (Gazette of India, Part III-Sec 4, No. 633)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/277269.pdf",
+      "url_type": "pdf",
       "copy_type": "official"
     },
     {
