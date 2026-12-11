@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -18,6 +18,38 @@
     "Other"
   ],
   "notifications": [
+    {
+      "id": "2026-12-04-rajasthan-holiday-list-for-2027-published",
+      "date": "2026-12-04",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Rajasthan",
+      "title": "Holiday list for 2027 published",
+      "summary": "Rajasthan's General Administration Department has declared 33 public holidays for calendar year 2027, from Guru Gobind Singh Jayanti on 15 January to Christmas on 25 December, along with a separate list of optional holidays from which state government staff may pick two. District Collectors may also declare two local holidays for their districts. Employers in Rajasthan can use the list when fixing national and festival holidays for 2027.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration Department (Group-6), Government of Rajasthan",
+      "notification_no": "No. P.6(1)GAD/Gr.6/2026-5646 dated 04.12.2026",
+      "url": "https://gad.rajasthan.gov.in/writereaddata/OrdersCirculars/202612040240009977110Holidayorder-2027.pdf",
+      "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-12-04-central-esi-corporation-reconstituted",
+      "date": "2026-12-04",
+      "category": "ESIC",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "ESI Corporation reconstituted under the Code on Social Security",
+      "summary": "The Labour Ministry has formed a fresh Employees' State Insurance Corporation under section 5 of the Code on Social Security, 2020, replacing the body set up in August 2023 (S.O. 3745(E)). The Union Labour Minister chairs it, with members from the Centre, the states, employers, trade unions, the medical profession and Parliament. This is a governance change only: ESI contribution rates, benefits and the ₹21,000 wage ceiling stay as they are, so employers need take no action.",
+      "effective": "4 December 2026",
+      "effective_date": "2026-12-04",
+      "authority": "Ministry of Labour and Employment, Government of India",
+      "notification_no": "S.O. 6617(E) dated 4 December 2026 (Gazette of India Extraordinary No. 6370)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278487.pdf",
+      "url_type": "pdf",
+      "copy_type": "official"
+    },
     {
       "id": "2026-12-03-west-bengal-holiday-list-for-2027-published",
       "date": "2026-12-03",
@@ -48,6 +80,22 @@
       "notification_no": "No. KLS/7035/2026-subc C1 (Kerala Gazette Extraordinary No. 3246, 03.12.2026)",
       "url": "https://compose.kerala.gov.in/egazette",
       "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-12-03-central-draft-dgosh-fci-inspection-scheme-2026",
+      "date": "2026-12-03",
+      "category": "Factories & Safety",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "Draft DGOSH Facilitation, Compliance and Inspection Scheme, 2026 published",
+      "summary": "The Labour Ministry has published a draft scheme under the OSH Code for web-based, risk-scored inspections by the Directorate General Occupational Safety and Health, which covers dock work, ships and port equipment. Inspections would be picked by the portal with minimal human choice, with cooling-off periods of three, six or nine months for high, medium and low-risk items, and non-compliances reported through the portal. Ports, stevedoring and dock-work contractors can send comments to the Ministry within 45 days of publication.",
+      "effective": "Draft stage – comments within 45 days of publication",
+      "effective_date": "",
+      "authority": "Ministry of Labour and Employment, Government of India",
+      "notification_no": "G.S.R. 1031(E) dated 3 December 2026",
+      "url": "https://www.labour.gov.in/static/uploads/2026/12/b37dde4fde1537c228fca2153329247b.pdf",
+      "url_type": "pdf",
       "copy_type": "official"
     },
     {
@@ -595,6 +643,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-10-15-punjab-holiday-list-for-2027-published",
+      "date": "2026-10-15",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Punjab",
+      "title": "Holiday list for 2027 published",
+      "summary": "Punjab has notified its gazetted holidays for 2027, starting with the Prakash Purab of Sri Guru Gobind Singh Ji on 15 January, together with all Saturdays and Sundays. The list also covers Republic Day, Holi, Shaheedi Diwas of Bhagat Singh, Rajguru and Sukhdev, Baisakhi and May Day. Employers in Punjab can use it when fixing festival holidays for 2027.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Department of Personnel (Personnel Policy-3 Branch), Government of Punjab",
+      "notification_no": "No. 06/03/2026-2PP3/551, dated 15.10.2026",
+      "url": "https://punjab.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-10-14-uttarakhand-vda-revised-for-57-scheduled-employments",
       "date": "2026-10-14",
       "category": "Minimum Wages",
@@ -616,7 +680,7 @@
       "category": "Holidays",
       "jurisdiction": "State",
       "state": "Sikkim",
-      "title": "Sikkim: Holiday list for 2027 published",
+      "title": "Holiday list for 2027 published",
       "summary": "Sikkim's Home Department has notified the 2027 public holidays for state government offices, public sector undertakings and educational institutions: 45 holiday days in 2027, including five days for Durga Puja (Dasain) and three for Laxmi Puja (Deepawali), plus three days in early January 2028 for Losoong/Namsoong and Nyenpa Guzom. All second and fourth Saturdays are also holidays, and each employee may take one of seven listed restricted holidays. Employers in Sikkim can use the list when fixing the national and festival holidays for 2027.",
       "effective": "1 January 2027 to 31 December 2027",
       "effective_date": "2027-01-01",
@@ -656,6 +720,22 @@
       "notification_no": "No. LE&SD.9/2023/Pt/33",
       "url": "https://megpns.gov.in/gazette/",
       "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-10-07-central-esic-funeral-expenses-raised-to-20000",
+      "date": "2026-10-07",
+      "category": "ESIC",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "ESIC funeral expenses raised to ₹20,000",
+      "summary": "ESIC has fixed the funeral expenses payable on the death of an insured person at ₹20,000, up from ₹15,000, under Rule 21 of the Social Security (Central) Rules, 2026 read with Section 32(1)(f) of the Code on Social Security. The higher amount applies from 8 May 2026, so dependants (or the person who paid for the funeral) of insured employees who died on or after that date can claim it at the ESIC branch office. HR teams should update their employee benefit notes accordingly.",
+      "effective": "8 May 2026",
+      "effective_date": "2026-05-08",
+      "authority": "Employees' State Insurance Corporation",
+      "notification_no": "No. N-12011/1/2023-P&D dated 7 October 2026 (Gazette of India, Part III-Sec 4, No. 633)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/277269.pdf",
+      "url_type": "pdf",
       "copy_type": "official"
     },
     {
