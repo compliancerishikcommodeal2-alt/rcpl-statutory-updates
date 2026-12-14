@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -499,6 +499,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-11-05-puducherry-holiday-list-for-2027-published",
+      "date": "2026-11-05",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Puducherry",
+      "title": "Holiday list for 2027 published",
+      "summary": "Puducherry's Home Department has notified the 2027 holidays: 17 public holidays for government offices in each region (Puducherry and Karaikal, Mahe and Yanam), 18 bank holidays under the Negotiable Instruments Act, and 33 restricted holidays from which staff may pick two. Mahe and Yanam have some region-specific days (for example Vishu and Onam in Mahe, Ugadi in Yanam). Employers in the UT should use it to fix their 2027 national and festival holiday calendar.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Home Department, Government of Puducherry",
+      "notification_no": "G.O. Ms. No. 109 dated 05.11.2026 (Gazette Extraordinary Part I No. 192, 06.11.2026)",
+      "url": "https://py.gov.in/sites/default/files/homepholiday2027_0.pdf",
+      "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-11-04-gujarat-holiday-list-for-2027-published",
       "date": "2026-11-04",
       "category": "Holidays",
@@ -735,6 +751,22 @@
       "authority": "Department of Personnel (Personnel Policy-3 Branch), Government of Punjab",
       "notification_no": "No. 06/03/2026-2PP3/551, dated 15.10.2026",
       "url": "https://punjab.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-10-15-meghalaya-holiday-list-for-2027-published",
+      "date": "2026-10-15",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Meghalaya",
+      "title": "Holiday list for 2027 published",
+      "summary": "Meghalaya has declared 23 general holidays and 22 Negotiable Instruments Act holidays for 2027, plus a special holiday on 22 June 2027 (Rev. Thomas Jones Day) in the Khasi, Jaintia and Ri-Bhoi districts. Deputy Commissioners may add up to three local holidays, and employees may choose two of ten restricted holidays. Employers in the state should align their 2027 holiday calendar with this list.",
+      "effective": "Calendar year 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration (A) Department, Government of Meghalaya",
+      "notification_no": "No. GAA.87/2026/18 dated 15.10.2026",
+      "url": "https://www.meghalaya.gov.in/holiday",
       "url_type": "page",
       "copy_type": "official"
     },
