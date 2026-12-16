@@ -179,6 +179,22 @@
       "copy_type": "official"
     },
     {
+      "id": "2026-12-04-central-draft-epfo-esic-fci-inspection-scheme-2026",
+      "date": "2026-12-04",
+      "category": "Provident Fund",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "Draft EPFO and ESIC Facilitation, Compliance and Inspection Scheme, 2026 published",
+      "summary": "The Labour Ministry has published a draft scheme under the Social Security Code setting out how EPFO and ESIC will choose and run inspections. Establishments would be given a risk score from their filing and contribution data, grouped as high, medium or low risk, and picked at random within each group for web-based inspection on the Shram Suvidha Portal; an establishment once inspected would not be picked again at random for two years, though special inspections on complaints or serious default can still be ordered. Notices served on the portal would count as delivered, and inspection reports must be issued online within two working days. Employers covered by PF or ESI can send comments to the Ministry within 45 days of publication.",
+      "effective": "Draft stage – comments within 45 days of publication",
+      "effective_date": "",
+      "authority": "Ministry of Labour and Employment, Government of India",
+      "notification_no": "G.S.R. 1034(E) dated 4 December 2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278554.pdf",
+      "url_type": "pdf",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-12-03-central-draft-dgms-fci-inspection-scheme-2026",
       "date": "2026-12-03",
       "category": "Factories & Safety",
