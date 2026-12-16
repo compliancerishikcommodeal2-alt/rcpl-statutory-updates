@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -18,6 +18,70 @@
     "Other"
   ],
   "notifications": [
+    {
+      "id": "2026-12-15-chandigarh-osh-rules-2026-notified",
+      "date": "2026-12-15",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Chandigarh",
+      "title": "Chandigarh Occupational Safety, Health and Working Conditions Rules, 2026 notified",
+      "summary": "Chandigarh has finalised its rules under the OSH Code, 2020, in force from publication in the UT Gazette on 15 December 2026. They cover online registration of establishments, working hours (no more than 48 hours a week), overtime at twice the ordinary wage rate, weekly holiday notices, welfare facilities and contract labour. Every employer must file the annual return in Form XVIII (Part 1) electronically by the last day of February following each calendar year.",
+      "effective": "15 December 2026",
+      "effective_date": "2026-12-15",
+      "authority": "Labour Department (Labour and Employment Branch, Home Department), Chandigarh Administration",
+      "notification_no": "No. 732013-HII(2)-2026/10668 dated 10.12.2026 (Chandigarh Administration Gazette No. 153, 15.12.2026)",
+      "url": "https://egazette.chd.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-12-12-chandigarh-social-security-rules-2026-notified",
+      "date": "2026-12-12",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Chandigarh",
+      "title": "Chandigarh Social Security Rules, 2026 notified",
+      "summary": "Chandigarh's final rules under the Code on Social Security, 2020 took effect on publication in the UT Gazette on 12 December 2026. They set the UT-level procedures for gratuity, maternity benefit, the building and construction workers' cess and welfare boards, and registration of unorganised workers, and they replace the earlier UT rules on these subjects. Employers in Chandigarh should align gratuity nominations, maternity benefit practice and construction cess payments with the new rules.",
+      "effective": "12 December 2026",
+      "effective_date": "2026-12-12",
+      "authority": "Labour Department (Labour and Employment Branch, Home Department), Chandigarh Administration",
+      "notification_no": "No. 732012-HII(2)-2026/10662 dated 10.12.2026 (Chandigarh Administration Gazette No. 151, 12.12.2026)",
+      "url": "https://egazette.chd.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-12-11-chandigarh-industrial-relations-rules-2026-notified",
+      "date": "2026-12-11",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Chandigarh",
+      "title": "Industrial Relations (Chandigarh) Rules, 2026 notified",
+      "summary": "Chandigarh has notified its final rules under the Industrial Relations Code, 2020, in force from publication in the UT Gazette on 11 December 2026. They cover Works Committees, Grievance Redressal Committees (with women workers represented), trade union registration, standing orders, strikes and lock-outs, and lay-off, retrenchment and closure, replacing the UT's old Industrial Disputes, Standing Orders and Trade Union rules. Employers should review committees and standing orders against the new rules.",
+      "effective": "11 December 2026",
+      "effective_date": "2026-12-11",
+      "authority": "Labour Department (Labour and Employment Branch, Home Department), Chandigarh Administration",
+      "notification_no": "No. 732011-HII(2)-2026/10665 dated 10.12.2026 (Chandigarh Administration Gazette No. 150, 11.12.2026)",
+      "url": "https://egazette.chd.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-12-10-chandigarh-code-on-wages-rules-2026-notified",
+      "date": "2026-12-10",
+      "category": "Labour Codes",
+      "jurisdiction": "State",
+      "state": "Chandigarh",
+      "title": "Chandigarh Code on Wages Rules, 2026 notified",
+      "summary": "Chandigarh's final rules under the Code on Wages, 2019 came into force on publication in the UT Gazette on 10 December 2026. They provide for an 8-hour day and 48-hour week, DA revision before 1 April and 1 October each year, a 5% increment on the minimum wage after every 5 years of service in the same skill category, total deductions capped at 50% of wages, and wage slips on or before payday. Principal employers must pay unpaid wages of a defaulting contractor and can recover them from the contractor.",
+      "effective": "10 December 2026",
+      "effective_date": "2026-12-10",
+      "authority": "Labour Department (Labour and Employment Branch, Home Department), Chandigarh Administration",
+      "notification_no": "No. 732014-HII(2)-2026/10659 dated 10.12.2026 (Chandigarh Administration Gazette No. 149, 10.12.2026)",
+      "url": "https://egazette.chd.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
     {
       "id": "2026-12-10-karnataka-shops-registration-no-longer-needs-renewal",
       "date": "2026-12-10",
