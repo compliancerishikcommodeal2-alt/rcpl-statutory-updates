@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -18,6 +18,22 @@
     "Other"
   ],
   "notifications": [
+    {
+      "id": "2026-12-16-haryana-holiday-list-for-2027-published",
+      "date": "2026-12-16",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Haryana",
+      "title": "Holiday list for 2027 published",
+      "summary": "Haryana's Human Resources Department has declared the public holidays for 2027. Schedule I lists 18 gazetted holidays falling on working days, including Republic Day (26 January), Holi (23 March), Diwali (29 October) and Haryana Day (1 November); Schedule II lists restricted holidays from which any three may be chosen. Establishments in Haryana should use the list to plan their 2027 national and festival holidays.",
+      "effective": "1 January 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Human Resources Department, Government of Haryana",
+      "notification_no": "No. 28/67/2008-1HR-I dated 16.12.2026",
+      "url": "https://csharyana.gov.in/wp-content/uploads/2026/12/Declaration-of-Holidays.pdf",
+      "url_type": "pdf",
+      "copy_type": "official"
+    },
     {
       "id": "2026-12-15-chandigarh-osh-rules-2026-notified",
       "date": "2026-12-15",
@@ -47,6 +63,22 @@
       "authority": "Labour Department (Labour and Employment Branch, Home Department), Chandigarh Administration",
       "notification_no": "No. 732012-HII(2)-2026/10662 dated 10.12.2026 (Chandigarh Administration Gazette No. 151, 12.12.2026)",
       "url": "https://egazette.chd.gov.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-12-11-delhi-holiday-list-for-2027-published",
+      "date": "2026-12-11",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Delhi",
+      "title": "Holiday list for 2027 published",
+      "summary": "The Delhi Government has declared 15 holidays for 2027 under Section 25 of the Negotiable Instruments Act, 1881, published in the Delhi Gazette (Extraordinary) of 11 December 2026. They include Republic Day (26 January), Holi (23 March), Independence Day (15 August), Gandhi Jayanti (2 October), Diwali (29 October) and Christmas (25 December); 1 April 2027 is also a bank holiday for annual closing. Employers in Delhi should use this list when fixing their 2027 holiday calendar.",
+      "effective": "1 January 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration Department (Co-ordination Branch), Government of NCT of Delhi",
+      "notification_no": "F. No. 53/866/GAD/CN/2026/7065-7108 dated 11.12.2026",
+      "url": "https://egazette.gov.in/",
       "url_type": "page",
       "copy_type": "official"
     },
