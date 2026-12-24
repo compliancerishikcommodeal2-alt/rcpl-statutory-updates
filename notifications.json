@@ -19,6 +19,22 @@
   ],
   "notifications": [
     {
+      "id": "2026-12-21-jammu-and-kashmir-holiday-list-for-2027-published",
+      "date": "2026-12-21",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Jammu and Kashmir",
+      "title": "Holiday list for 2027 published",
+      "summary": "The J&K General Administration Department has fixed 28 UT-wide holidays for 2027 (Annexure A), including Republic Day (26 January), Mahashivratri (6 March), Eid-ul-Fitr (10 March), Independence Day (15 August), Accession Day (26 October), Diwali (29 October) and Christmas (25 December); Muslim festival dates depend on the moon. Annexure B adds provincial holidays for Kashmir and Jammu, district or tehsil-level local holidays and restricted holidays. Employers in Jammu and Kashmir should use these lists to plan their 2027 holiday calendar.",
+      "effective": "1 January 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration Department, Government of Jammu and Kashmir",
+      "notification_no": "Government Order No. 2215-JK(GAD) of 2026 dated 21.12.2026",
+      "url": "https://jkgad.nic.in/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
       "id": "2026-12-16-haryana-holiday-list-for-2027-published",
       "date": "2026-12-16",
       "category": "Holidays",
@@ -1151,6 +1167,22 @@
       "authority": "Chief Labour Commissioner (Central)",
       "notification_no": "File No. 6/1/2026-VDA (Labour Bureau)",
       "url": "https://clc.gov.in/clc/",
+      "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-10-01-nagaland-holiday-list-for-2027-published",
+      "date": "2026-10-01",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Nagaland",
+      "title": "Holiday list for 2027 published",
+      "summary": "Nagaland's Home Department has declared 15 general holidays for 2027 for state government offices, including Republic Day (26 January), Good Friday (26 March), Independence Day (15 August), Diwali (29 October), State Inauguration Day (1 December) and a nine-day Christmas break from 23 to 31 December. It also lists restricted holidays for various tribal and community festivals, and a separate list of public holidays under Section 25 of the Negotiable Instruments Act, 1881. Employers in Nagaland should use these lists to plan their 2027 holiday calendar.",
+      "effective": "1 January 2027",
+      "effective_date": "2027-01-01",
+      "authority": "Home Department, Government of Nagaland",
+      "notification_no": "No. GAB/GEN/16/2010(Pt) dated 01.10.2026 (Nagaland Gazette Part-IIA, 15.10.2026)",
+      "url": "https://govtpress.nagaland.gov.in/egazette-15-october-2026/",
       "url_type": "page",
       "copy_type": "official"
     },
