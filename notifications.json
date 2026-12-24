@@ -19,22 +19,6 @@
   ],
   "notifications": [
     {
-      "id": "2026-12-21-jammu-and-kashmir-holiday-list-for-2027-published",
-      "date": "2026-12-21",
-      "category": "Holidays",
-      "jurisdiction": "State",
-      "state": "Jammu and Kashmir",
-      "title": "Holiday list for 2027 published",
-      "summary": "The J&K General Administration Department has fixed 28 UT-wide holidays for 2027 (Annexure A), including Republic Day (26 January), Mahashivratri (6 March), Eid-ul-Fitr (10 March), Independence Day (15 August), Accession Day (26 October), Diwali (29 October) and Christmas (25 December); Muslim festival dates depend on the moon. Annexure B adds provincial holidays for Kashmir and Jammu, district or tehsil-level local holidays and restricted holidays. Employers in Jammu and Kashmir should use these lists to plan their 2027 holiday calendar.",
-      "effective": "1 January 2027",
-      "effective_date": "2027-01-01",
-      "authority": "General Administration Department, Government of Jammu and Kashmir",
-      "notification_no": "Government Order No. 2215-JK(GAD) of 2026 dated 21.12.2026",
-      "url": "https://jkgad.nic.in/",
-      "url_type": "page",
-      "copy_type": "official"
-    },
-    {
       "id": "2026-12-16-haryana-holiday-list-for-2027-published",
       "date": "2026-12-16",
       "category": "Holidays",
@@ -176,6 +160,22 @@
       "notification_no": "Circular No. P&S/SCA/CR-60/2024-25 dated 10.12.2026",
       "url": "https://labour.karnataka.gov.in/",
       "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-12-09-lakshadweep-holiday-list-for-2027-published",
+      "date": "2026-12-09",
+      "category": "Holidays",
+      "jurisdiction": "State",
+      "state": "Lakshadweep",
+      "title": "Holiday list for 2027 published",
+      "summary": "The Lakshadweep Administration has declared its 2027 holidays under Section 25 of the Negotiable Instruments Act. Annexure-I lists 21 closed holidays for government offices and banks, including Pongal (15 January), Id-ul-Fitr (10 March), Diwali (29 October) and Christmas (25 December), with four of them falling on Sundays; Annexure-II lists 25 restricted holidays, of which employees may take any two. Moon-dependent Id and Muharram dates may be changed by later order. Establishments in Lakshadweep should use the list to plan their 2027 holidays.",
+      "effective": "1 January 2027",
+      "effective_date": "2027-01-01",
+      "authority": "General Administration & Protocol, Lakshadweep Administration",
+      "notification_no": "F.No.35/02/2018-Genl dated 09.12.2026 (Lakshadweep Gazette Extraordinary Vol. LXII No. 77, 10.12.2026)",
+      "url": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17972254073584.pdf",
+      "url_type": "pdf",
       "copy_type": "official"
     },
     {
@@ -624,6 +624,22 @@
       "notification_no": "No. 5/III-2026-39(2)/2016 dated 17 November 2026",
       "url": "https://up.gov.in/",
       "url_type": "page",
+      "copy_type": "official"
+    },
+    {
+      "id": "2026-11-16-goa-new-shops-act-in-force-and-24-hour-opening-allowed",
+      "date": "2026-11-16",
+      "category": "Shops & Establishments",
+      "jurisdiction": "State",
+      "state": "Goa",
+      "title": "New Goa Shops and Establishments Act in force; 24-hour opening allowed for three years",
+      "summary": "Goa has brought its Shops and Establishments (Regulation of Employment and Conditions of Service) Act, 2025 into force from 16 November 2026. By a second notification the same day, all establishments, shopping complexes and malls in Goa may stay open 24 hours for three years unless the permission is revoked. Employers using this must still follow every condition of the Act and its Rules, as any violation can lead to action.",
+      "effective": "16 November 2026",
+      "effective_date": "2026-11-16",
+      "authority": "Department of Labour, Government of Goa",
+      "notification_no": "Nos. 26/53/2026-LAB/533 and 26/53/2026-LAB/534 dated 16.11.2026 (Official Gazette Series I No. 33, Extraordinary No. 3)",
+      "url": "https://labour.goa.gov.in/wp-content/uploads/2026/11/Section-11-of-the-Goa-Shops-and-Establishments-Act.pdf",
+      "url_type": "pdf",
       "copy_type": "official"
     },
     {
