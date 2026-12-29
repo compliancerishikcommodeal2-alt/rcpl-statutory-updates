@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -1731,22 +1731,6 @@
       "copy_type": "official"
     },
     {
-      "date": "2026-06-29",
-      "category": "Provident Fund",
-      "jurisdiction": "Central",
-      "state": "Central",
-      "title": "PF trust Amnesty open until 28 December 2026",
-      "summary": "Establishments running PF trusts that are recognised under the Income Tax Act but lack an EPFO exemption order can regularise them retrospectively under the Amnesty, 2026. Applications close on 28 December 2026; without regularisation, the trust's income-tax recognition is at risk.",
-      "effective": "Until 28 December 2026",
-      "effective_date": "2026-06-29",
-      "authority": "Employees’ Provident Fund Organisation",
-      "notification_no": "AMNESTY, 2026 – Part C of the Annexure to the EPF Scheme, 2026 (G.S.R. 525(E), 29.06.2026)",
-      "url": "https://www.epfindia.gov.in/site_en/circulars.php",
-      "url_type": "page",
-      "id": "2026-06-29-central-pf-trust-amnesty-open-until-28-december-2026",
-      "copy_type": "official"
-    },
-    {
       "id": "2026-06-23-delhi-mcd-merges-trade-licence-with-property-tax",
       "date": "2026-06-23",
       "category": "Trade Licence",
@@ -2151,6 +2135,24 @@
       "copy_type": "official",
       "archived_on": "2026-11-23",
       "archived_reason": "Expired – the campaign closed on 31 Oct 2026"
+    },
+    {
+      "date": "2026-06-29",
+      "category": "Provident Fund",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "PF trust Amnesty open until 28 December 2026",
+      "summary": "Establishments running PF trusts that are recognised under the Income Tax Act but lack an EPFO exemption order can regularise them retrospectively under the Amnesty, 2026. Applications close on 28 December 2026; without regularisation, the trust's income-tax recognition is at risk.",
+      "effective": "Until 28 December 2026",
+      "effective_date": "2026-06-29",
+      "authority": "Employees’ Provident Fund Organisation",
+      "notification_no": "AMNESTY, 2026 – Part C of the Annexure to the EPF Scheme, 2026 (G.S.R. 525(E), 29.06.2026)",
+      "url": "https://www.epfindia.gov.in/site_en/circulars.php",
+      "url_type": "page",
+      "id": "2026-06-29-central-pf-trust-amnesty-open-until-28-december-2026",
+      "copy_type": "official",
+      "archived_on": "2026-12-29",
+      "archived_reason": "Expired – the PF-trust amnesty window closed on 28 December 2026"
     },
     {
       "id": "2026-04-21-odisha-professional-tax-abolished",
