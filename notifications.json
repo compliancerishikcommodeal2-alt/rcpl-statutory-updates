@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -18,6 +18,22 @@
     "Other"
   ],
   "notifications": [
+    {
+      "id": "2026-12-29-central-epf-administrative-charges-fixed-at-0-50-percent",
+      "date": "2026-12-29",
+      "category": "Provident Fund",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "EPF administrative charges set at 0.50% of wages under the EPF Scheme 2026",
+      "summary": "Under paragraph 29(1) of the new EPF Scheme, 2026, the Central Government has fixed the administrative charges that every employer pays to EPFO at 0.50% of the wages on which PF is calculated. The minimum is ₹500 a month per establishment, or ₹75 a month for a non-functional establishment with no contributing member. The rates apply from 29 June 2026, when the 2026 Scheme began, and replace the 2018 notification S.O. 2011(E). Employers should check their monthly ECR challans carry the correct admin charge.",
+      "effective": "From 29 June 2026",
+      "effective_date": "2026-06-29",
+      "authority": "Ministry of Labour & Employment, Government of India",
+      "notification_no": "S.O. 6992(E) dated 28.12.2026 (Gazette of India Extraordinary, 29.12.2026)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/279129.pdf",
+      "url_type": "pdf",
+      "copy_type": "official"
+    },
     {
       "id": "2026-12-23-central-epfo-vishwas-2026-extended-to-28-june-2027",
       "date": "2026-12-23",
