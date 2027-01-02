@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "categories": [
     "Labour Codes",
     "Minimum Wages",
@@ -991,22 +991,6 @@
       "authority": "Revenue & Disaster Management Department, Government of Odisha",
       "notification_no": "No. RDM-Reg-MISC-0014-2026-44027/R",
       "url": "https://odisha.gov.in/",
-      "url_type": "page",
-      "copy_type": "official"
-    },
-    {
-      "id": "2026-10-28-central-esic-new-amnesty-scheme-extended-to-31-december",
-      "date": "2026-10-28",
-      "category": "ESIC",
-      "jurisdiction": "Central",
-      "state": "Central",
-      "title": "ESIC New Amnesty Scheme extended to 31 December 2026",
-      "summary": "ESIC extended its New Amnesty Scheme, 2025 by three months on the same terms. Employers can settle cases filed under Sections 75 and 82 of the ESI Act, and criminal cases against employers and insured persons can be withdrawn.",
-      "effective": "Until 31 December 2026",
-      "effective_date": "",
-      "authority": "Ministry of Labour & Employment / ESIC",
-      "notification_no": "",
-      "url": "https://ddnews.gov.in/en/govt-extends-new-amnesty-scheme-2025-till-december-31-2026-to-resolve-pending-cases",
       "url_type": "page",
       "copy_type": "official"
     },
@@ -2212,6 +2196,24 @@
     }
   ],
   "archive": [
+    {
+      "id": "2026-10-28-central-esic-new-amnesty-scheme-extended-to-31-december",
+      "date": "2026-10-28",
+      "category": "ESIC",
+      "jurisdiction": "Central",
+      "state": "Central",
+      "title": "ESIC New Amnesty Scheme extended to 31 December 2026",
+      "summary": "ESIC extended its New Amnesty Scheme, 2025 by three months on the same terms. Employers can settle cases filed under Sections 75 and 82 of the ESI Act, and criminal cases against employers and insured persons can be withdrawn.",
+      "effective": "Until 31 December 2026",
+      "effective_date": "",
+      "authority": "Ministry of Labour & Employment / ESIC",
+      "notification_no": "",
+      "url": "https://ddnews.gov.in/en/govt-extends-new-amnesty-scheme-2025-till-december-31-2026-to-resolve-pending-cases",
+      "url_type": "page",
+      "copy_type": "official",
+      "archived_on": "2027-01-02",
+      "archived_reason": "Expired – ESIC New Amnesty Scheme, 2025 closed on 31 December 2026"
+    },
     {
       "date": "2026-10-13",
       "category": "Provident Fund",
